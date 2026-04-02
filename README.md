@@ -1,16 +1,14 @@
-# 🧠 Thinking Skills for Claude Code
+# 🧠 Thinking Skills for Claude Code / OpenClaw
 
-20 human thinking frameworks as Claude Code custom commands.
+20 human thinking frameworks as OpenClaw agent custom commands (adapted from wanikua/thinking-skills).
 
 ## Install
 
-Copy `.claude/commands/` into your project root:
+Copy `.claude/commands/` into your OpenClaw workspace `skills/` directory, or link to `references/` for framework documentation.
 
-```bash
-cp -r .claude/ /path/to/your-project/
-```
+## Original Project
 
-Then in Claude Code, use `/command-name` to invoke any thinking skill.
+This is an adaptation of [wanikua/thinking-skills](https://github.com/wanikua/thinking-skills) (MIT License) for the OpenClaw agent ecosystem.
 
 ## Skills
 
@@ -40,11 +38,11 @@ Then in Claude Code, use `/command-name` to invoke any thinking skill.
 ## Usage Example
 
 ```
-> /critical-thinking Should we switch from REST to GraphQL for our API?
-> /red-team Our plan to launch in 3 markets simultaneously
-> /premortem The new pricing model we're about to ship
+/critical-thinking Should we switch from REST to GraphQL for our API?
+/red-team Our plan to launch in 3 markets simultaneously
+/premortem The new pricing model we're about to ship
 ```
 
 ## License
 
-MIT — use however you want.
+MIT — use however you want. See [LICENSE](LICENSE) for details.
